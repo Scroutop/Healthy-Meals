@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthy Meals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient background shapes for glassmorphism effects -->
+  <div class="ambient-bg">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+
+  <header class="site-header glass">
+    <div class="header-inner">
+      <a class="logo" href="#home" data-i18n="siteTitle">Healthy Meals</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active" data-page="home" data-i18n="navHome">Home</a>
+        <a href="#nutrients" class="nav-link" data-page="nutrients" data-i18n="navNutrients">Nutrients</a>
+        <a href="#meals" class="nav-link" data-page="meals" data-i18n="navMeals">Meals</a>
+        <a href="#links" class="nav-link" data-page="links" data-i18n="navLinks">Useful Links</a>
+        <a href="#sources" class="nav-link" data-page="sources" data-i18n="navSources">Sources</a>
+        <a href="#info" class="nav-link" data-page="info" data-i18n="navInfo">Info</a>
+      </nav>
+      <div class="header-controls">
+        <button type="button" id="langToggle" class="icon-btn glass-btn" aria-label="Switch language" title="English / Lietuvių">EN</button>
+        <button type="button" id="themeToggle" class="icon-btn glass-btn" aria-label="Switch theme" title="Dark / Light"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="page-home" class="page active">
+      <div class="hero glass-panel">
+        <h1 data-i18n="heroTitle">Healthy Eating Basics</h1>
+        <p class="lead" data-i18n="heroLead">My goal was to create a website where you can learn about a healthy diet and how to make simple healthy meals.</p>
+        <div class="hero-actions">
+          <a href="#nutrients" class="btn btn-primary nav-jump" data-page="nutrients" data-i18n="heroBtnNutrients">Read About Nutrients</a>
+          <a href="#meals" class="btn btn-secondary nav-jump" data-page="meals" data-i18n="heroBtnMeals">See The Meals</a>
+        </div>
+      </div>
+      <div class="card-grid">
+        <article class="card glass-panel interactive-card">
+          <h2 data-i18n="homeCard1Title">What are nutrients?</h2>
+          <p data-i18n="homeCard1Text">Info about carbs, protein, fat, fiber and vitamins.</p>
+        </article>
+        <article class="card glass-panel interactive-card">
+          <h2 data-i18n="homeCard2Title">Cheap Meals</h2>
+          <p data-i18n="homeCard2Text">Two simple chicken recipes with prices from Lidl and a calorie calculator.</p>
+        </article>
+        <article class="card glass-panel interactive-card">
+          <h2 data-i18n="homeCard3Title">Calorie Math</h2>
+          <p data-i18n="homeCard3Text">You can type in the calories you burn in a day, and the site will change the ingredient amounts for you.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="page-nutrients" class="page">
+      <h1 data-i18n="nutrientsTitle" class="glow-text">Nutrients</h1>
+      <p class="section-intro" data-i18n="nutrientsIntro">What do I need to know about nutrients?</p>
+
+      <article class="nutrient-card glass-panel interactive-card">
+        <h2 data-i18n="carbsTitle">Carbohydrates</h2>
+        <p data-i18n="carbsText">Carbohydrates are one of the body’s main sources of energy, helping fuel your brain, muscles, and daily activities. They are broken down into glucose, which your body uses immediately or stores for later use. Carbohydrates can be found in many foods, including bread, rice, and potatoes.</p>
+      </article>
+
+      <article class="nutrient-card glass-panel interactive-card">
+        <h2 data-i18n="proteinTitle">Protein</h2>
+        <p data-i18n="proteinText">Protein is essential for building and repairing tissues, as well as supporting muscle growth and immune function. It can be found in foods like eggs, chicken, and beans.</p>
+      </article>
+
+      <article class="nutrient-card glass-panel interactive-card">
+        <h2 data-i18n="fatTitle">Fat</h2>
+        <p data-i18n="fatText">Fats provide a concentrated source of energy and help absorb certain vitamins while supporting cell function. Healthy fats are found in avocado, nuts, and olive oil.</p>
+      </article>
+
+      <article class="nutrient-card glass-panel interactive-card">
+        <h2 data-i18n="fiberTitle">Fiber</h2>
+        <p data-i18n="fiberText">Fiber helps with digestion and keeps the digestive system healthy by promoting regular bowel movements. It is commonly found in whole grains, apples, and carrots.</p>
+      </article>
+
+      <article class="nutrient-card glass-panel interactive-card">
+        <h2 data-i18n="vitaminsTitle">Vitamins</h2>
+        <p data-i18n="vitaminsText">Vitamins are nutrients that support various body functions, including immunity, vision, and overall health. They can be found in foods such as oranges, spinach, milk and other vegetables/fruits.</p>
+      </article>
+    </section>
+
+    <section id="page-meals" class="page">
+      <h1 data-i18n="mealsTitle" class="glow-text">Meal Examples</h1>
+      <p class="section-intro" data-i18n="mealsIntro">Here are two easy chicken meals. The prices are just estimates from Lidl. You can adjust the portions below.</p>
+
+      <div class="calorie-panel card glass-panel interactive-card">
+        <h2 data-i18n="caloriePanelTitle">Calorie Calculator</h2>
+        <p data-i18n="caloriePanelText">Find out how many calories you need per day. If you enter it here, the recipe will change to fit your needs.</p>
+        <p>
+          <a href="https://www.calculator.net/calorie-calculator.html" target="_blank" rel="noopener noreferrer" class="external-link glow-link" data-i18n="calorieCalcLink">Open online calorie calculator ↗</a>
+        </p>
+        <label class="input-row" for="dailyCalories">
+          <span data-i18n="dailyCaloriesLabel">Calories you burn per meal:</span>
+          <input type="number" id="dailyCalories" min="800" max="6000" step="50" placeholder="660" class="glass-input">
+          <span class="unit">kcal</span>
+        </label>
+        <label class="input-row" for="portionCount">
+          <span data-i18n="portionLabel">How many portions to cook:</span>
+          <input type="number" id="portionCount" min="1" max="12" value="1" class="glass-input">
+        </label>
+        <p class="hint" id="calorieHint" data-i18n="calorieHint">Leave this empty for the normal recipe. Enter a number to change the ingredient amounts.</p>
+      </div>
+
+      <div class="meals-grid" id="mealsGrid"></div>
+    </section>
+
+    <section id="page-links" class="page">
+      <h1 data-i18n="linksTitle" class="glow-text">Useful Links</h1>
+      <p class="section-intro" data-i18n="linksIntro">These are some websites and channels that help with cooking and nutrition.</p>
+      <ul class="links-list glass-panel">
+        <li><a href="https://www.youtube.com/@ChefJackOvens" target="_blank" rel="noopener noreferrer" class="glow-link">Chef Jack Ovens (YouTube)</a></li>
+        <li><a href="https://www.calculator.net/calorie-calculator.html" target="_blank" rel="noopener noreferrer" class="glow-link">Calculator.net — Calorie Calculator</a></li>
+        <li><a href="https://www.myfitnesspal.com/" target="_blank" rel="noopener noreferrer" class="glow-link">MyFitnessPal — Track food &amp; calories</a></li>
+        <li><a href="https://www.lidl.lt/" target="_blank" rel="noopener noreferrer" class="glow-link">Lidl Lithuania</a></li>
+        <li><a href="https://www.choosemyplate.gov/" target="_blank" rel="noopener noreferrer" class="glow-link">ChooseMyPlate.gov — Balanced plates</a></li>
+      </ul>
+    </section>
+
+    <section id="page-sources" class="page">
+      <h1 data-i18n="sourcesTitle" class="glow-text">Sources</h1>
+      <p class="section-intro" data-i18n="sourcesIntro"></p>
+      <ul class="links-list glass-panel">
+        <li data-i18n="sourcesText1">I used Britannica to collect information for this project.</li>
+        <li data-i18n="sourcesText2" class="glow-link">https://www.britannica.com/</li>
+      </ul>
+    </section>
+
+    <section id="page-info" class="page">
+      <h1 data-i18n="infoTitle" class="glow-text">About This Project</h1>
+      <div class="info-card card glass-panel interactive-card">
+        <dl class="info-list">
+          <dt data-i18n="infoNameLabel">Name</dt>
+          <dd>Dovydas Rimas</dd>
+          <dt data-i18n="infoGradeLabel">Grade</dt>
+          <dd data-i18n="infoGrade">8th grade</dd>
+          <dt data-i18n="infoSchoolLabel">School</dt>
+          <dd>KMM school</dd>
+        </dl>
+        <p data-i18n="infoDesc">My goal was to create a website where you can learn about a healthy diet and how to make simple healthy meals.</p>
+        <p data-i18n="infoAiNote" style="font-weight: bold; color: var(--accent); font-size: 0.9em; margin-top: 1rem; text-shadow: 0 0 8px var(--accent-glow);">Note: The structure and code of this website were made with the help of AI.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer glass">
+    <p data-i18n="footer">Healthy Meals · Dovydas Rimas · KMM school · 2026</p>
+  </footer>
+
+  <script src="meals.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
